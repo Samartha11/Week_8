@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form - Mero Hostel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-text">MERO HOSTEL</span>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search by Location ...">
+                <button type="submit">🔍</button>
+            </div>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="#about">About</a>
+                <a href="hostels.html">Hostels</a>
+                <a href="#help">Help</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Registration Form -->
+    <section class="registration-section">
+        <div class="container">
+            <h1 class="form-title">REGISTRATION FORM</h1>
+            <form class="registration-form" id="registrationForm">
+                <div class="form-content">
+                    <div class="form-left">
+                        <h2>Your Details</h2>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="firstName" name="firstName" placeholder="First Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="lastName" name="lastName" placeholder="Last Name" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="permanentAddress" name="permanentAddress" placeholder="Permanent Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="temporaryAddress" name="temporaryAddress" placeholder="Temporary Address" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <select id="country" name="country" required>
+                                    <option value="">Country</option>
+                                    <option value="nepal">Nepal</option>
+                                    <option value="india">India</option>
+                                    <option value="bangladesh">Bangladesh</option>
+                                    <option value="bhutan">Bhutan</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="city" name="city" placeholder="City" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="zipCode" name="zipCode" placeholder="Zip/Postal Code" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="Phone Number" required>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-right">
+                        <h2>Your Digital Photo</h2>
+                        <div class="photo-upload">
+                            <div class="photo-placeholder" id="photoPlaceholder">
+                                <span class="upload-icon">📷</span>
+                                <p>Upload your photo</p>
+                            </div>
+                            <input type="file" id="digitalPhoto" name="digitalPhoto" accept="image/*" style="display: none;">
+                            <button type="button" class="upload-btn" onclick="document.getElementById('digitalPhoto').click()">Choose File</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="submit" class="btn-next">Next</button>
+                    <button type="button" class="btn-cancel">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <span class="logo-text">MERO HOSTEL</span>
+                    </div>
+                    <p>Kathmandu, Anamagar</p>
+                    <p>📧 Mero Hostel</p>
+                </div>
+                <div class="footer-section">
+                    <h4>MAIN MENU</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#shop">Shop</a></li>
+                        <li><a href="#help">Help</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>COMPANY</h4>
+                    <ul>
+                        <li><a href="#company">The Company</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#press">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>DISCOVER</h4>
+                    <ul>
+                        <li><a href="#team">The Team</a></li>
+                        <li><a href="#history">Our History</a></li>
+                        <li><a href="#motto">Brand Motto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>FIND US ON</h4>
+                    <ul>
+                        <li><a href="#facebook">Facebook</a></li>
+                        <li><a href="#twitter">X / Twitter</a></li>
+                        <li><a href="#instagram">Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
